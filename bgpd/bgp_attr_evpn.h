@@ -29,7 +29,7 @@ enum overlay_index_type {
 	 * ESSENTIALLY UNSUPPORTED. The ESI is parsed from the NLRI, but never
 	 * recursively resolved via RT-1. The route is installed via its BGP
 	 * next hop, as without overlay index. Re-advertising encodes
-	 * attr->esi, not the parsed ESI.
+	 * the parsed ESI.
 	 */
 	OVERLAY_INDEX_ESI,
 	/*
